@@ -1,0 +1,47 @@
+@import './components.css';
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --bg: #f7f6f2;
+  --surface: #ffffff;
+  --surface2: #f0ede8;
+  --border: #e2ddd6;
+  --border2: #ccc7be;
+  --text: #1a1916;
+  --muted: #6b6760;
+  --accent: #2d5a3d;
+  --accent-light: #eaf2ec;
+  --accent-text: #1e3d29;
+  --amber: #b8621a;
+  --amber-light: #fef3e8;
+  --blue: #1d4b8a;
+  --blue-light: #eef3fb;
+  --red: #a33030;
+  --red-light: #fdf0f0;
+  --purple: #5c35a5;
+  --purple-light: #f2eefb;
+  --font: 'DM Sans', sans-serif;
+  --mono: 'DM Mono', monospace;
+  --r: 10px;
+  --r-lg: 16px;
+}
+
+body {
+  font-family: var(--font);
+  background: var(--bg);
+  color: var(--text);
+  min-height: 100vh;
+  scroll-behavior: smooth;
+}
+
+* {
+  transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease;
+}
+
+input[type="text"],
+input[type="date"],
+select,
+textarea {
+  font-family: var(--font);
+}
